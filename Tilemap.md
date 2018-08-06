@@ -17,6 +17,7 @@ Knöpfe von links nach rechts:
 Tileset fügt man mit Drag and Drop aus dem Baum links hinzu.
 
 Tilesets, die nicht mehr in Verwendung sind, können mit „TileMap/clear unused TileSet“ ent-fernt werden. Zur Klarheit was gelöscht wird, wird eine Statistik ausgegeben. Rot bedeutet, dass das Tilemap entfernt wird, wenn mit „Ja“ bestätigt wird.
+
 ![](https://raw.githubusercontent.com/robert-graf/Cirius/master/doc/map_statisic.png)
 ![](https://raw.githubusercontent.com/robert-graf/Cirius/master/doc/map_ts.png)
 
@@ -55,7 +56,7 @@ Knöpfe von oben nach unten:
 ***AutoTile
 
 ![](https://raw.githubusercontent.com/robert-graf/Cirius/master/doc/map_auto.png)
-
+![](https://raw.githubusercontent.com/robert-graf/Cirius/master/doc/map_sisters.png)
 
 In Tileset-Editor können Tiles miteinander verknüpft werden. Das AutoTile-Tool entscheidet durch die Einstellungen des Tileset, ob eine Kante, Ecke, Füllfläche oder Pfad hinzugefügt werden soll. Ist kein perfektes Tile vorhanden, so wählt das Programm ein möglichst sinnvol-les Tile aus. Haben mehre Tiles die gleiche Aufgabe, so wird zufällig ein Tile ausgewählt. 
 Zu 10)
@@ -63,5 +64,3 @@ Mit dem Tool können Kanten markiert werden. Sie verhindern, dass sich Tiles üb
 Hinweis: Diesem Tool fehlt noch etwas mehr „polish“ und ist daher noch etwas schwammig in der Handhabung. 
 
 Während ein AutoTile-Befehle aktiv sind, sind nur die in Tileset erstellten AutoTile sichtbar, statt das ganze Tileset. 
-
-![](https://raw.githubusercontent.com/robert-graf/Cirius/master/doc/map_sisters.png)
