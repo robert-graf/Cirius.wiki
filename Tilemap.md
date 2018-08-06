@@ -1,4 +1,4 @@
-#Tilemap (.tmx)
+# Tilemap (.tmx)
 ## Layersteuerung
 Die Liste mit den „Radiobuttons“ sind alle erstellten Layer. Der unterste Layer in der Liste wird über den anderen Layern im Hauptfenster gezeichnet. Der „Radiobutton“ zeigt den aktuellen Layer. Auf ihm wird gezeichnet.
 Fährt man mit der Maus über einen Layer, so wird nur dieser Layer temporär im Hauptfens-ter gezeichnet.
