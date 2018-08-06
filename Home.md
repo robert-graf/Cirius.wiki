@@ -3,8 +3,8 @@ Welcome to the Cirius wiki!
 # Übersicht
 
 ## Editor
-* 
-Tilemap/Tileset
+* Tilemap
+* Tileset
 * Sprites
 * Map
 * Skript
