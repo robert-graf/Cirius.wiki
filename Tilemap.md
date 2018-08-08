@@ -64,3 +64,11 @@ Mit dem Tool können Kanten markiert werden. Sie verhindern, dass sich Tiles üb
 Hinweis: Diesem Tool fehlt noch etwas mehr „polish“ und ist daher noch etwas schwammig in der Handhabung. 
 
 Während ein AutoTile-Befehle aktiv sind, sind nur die in Tileset erstellten AutoTile sichtbar, statt das ganze Tileset. 
+
+# Erweiterungen
+
+* Animierte Tiles (scroll, erscheinen, blend)
+* Verteilungslogic
+* Window (Autotile) in Hauptbildschrim integrieren.
+* Sissortool updaten.
+* Repairtool für autotile
