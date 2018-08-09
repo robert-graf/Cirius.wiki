@@ -72,3 +72,4 @@ Während ein AutoTile-Befehle aktiv sind, sind nur die in Tileset erstellten Aut
 * Window (Autotile) in Hauptbildschrim integrieren.
 * Sissortool updaten.
 * Repairtool für autotile
+* Komprimurng veränderbar machen
